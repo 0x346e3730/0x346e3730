@@ -7,12 +7,12 @@
   "followers": 23,
   "repos": 29,
   "starsEarned": 12,
-  "updated": "2026-12-01T02:33:23.940578249+04:00",
+  "updated": "2026-12-02T02:30:54.318762266+04:00",
   "totals": {
-    "contributions": 7728,
-    "activeDays": 276,
-    "days": 359,
-    "currentStreak": 13,
+    "contributions": 8095,
+    "activeDays": 277,
+    "days": 360,
+    "currentStreak": 14,
     "longestStreak": 21,
     "bestCount": 607,
     "bestDay": "2026-11-11"
@@ -1448,45 +1448,49 @@
     },
     {
       "date": "2026-11-30",
-      "count": 107
+      "count": 111
     },
     {
       "date": "2026-12-01",
-      "count": 23
+      "count": 382
+    },
+    {
+      "date": "2026-12-02",
+      "count": 4
     }
   ],
   "languages": [
     {
       "name": "Rust",
-      "share": 0.5997036395994824
+      "share": 0.5880034710546717
     },
     {
       "name": "PHP",
-      "share": 0.18994660443266237
+      "share": 0.20398940359772375
     },
     {
       "name": "TypeScript",
-      "share": 0.07443265592098203
+      "share": 0.07332070652366474
     },
     {
       "name": "C",
-      "share": 0.03543463387085127
+      "share": 0.034741158032246096
     },
     {
       "name": "JavaScript",
-      "share": 0.024484570617510117
+      "share": 0.02431393697890025
     },
     {
       "name": "Blade",
-      "share": 0.020712759526067114
+      "share": 0.021314873886548638
     },
     {
       "name": "Java",
-      "share": 0.01971910808523281
+      "share": 0.01933319398024182
     },
     {
       "name": "CSS",
-      "share": 0.008378505210867226
+      "share": 0.008283086357971866
     }
   ],
   "stars": [
@@ -1495,7 +1499,7 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 147212,
+      "stars": 149336,
       "starredAt": "2026-08-03T10:25:12Z"
     },
     {
@@ -1556,21 +1560,21 @@
       "repo": "oven-sh/bun",
       "url": "https://github.com/oven-sh/bun",
       "avatar": "https://avatars.githubusercontent.com/u/108928776?v=4",
-      "stars": 97106,
+      "stars": 97149,
       "prs": 2
     },
     {
       "repo": "reactive-resume/reactive-resume",
       "url": "https://github.com/reactive-resume/reactive-resume",
       "avatar": "https://avatars.githubusercontent.com/u/245328954?v=4",
-      "stars": 46240,
+      "stars": 46273,
       "prs": 1
     },
     {
       "repo": "symfony/symfony",
       "url": "https://github.com/symfony/symfony",
       "avatar": "https://avatars.githubusercontent.com/u/143937?v=4",
-      "stars": 31495,
+      "stars": 31504,
       "prs": 3
     },
     {
@@ -1607,13 +1611,13 @@
     "accessibility": 92,
     "bestPractices": 100,
     "seo": 100,
-    "bytes": 239660
+    "bytes": 239594
   },
   "carbon": {
     "url": "https://clauzier.dev/",
     "rating": "A+",
-    "grams": 0.02039554532,
-    "bytes": 239660,
+    "grams": 0.020389928588,
+    "bytes": 239594,
     "green": true,
     "hostedBy": "OVHcloud"
   }

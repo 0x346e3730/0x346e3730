@@ -7,12 +7,12 @@
   "followers": 23,
   "repos": 29,
   "starsEarned": 12,
-  "updated": "2026-12-09T02:31:24.198284108+04:00",
+  "updated": "2026-12-10T02:31:16.36602017+04:00",
   "totals": {
-    "contributions": 8340,
-    "activeDays": 276,
-    "days": 360,
-    "currentStreak": 1,
+    "contributions": 8373,
+    "activeDays": 277,
+    "days": 361,
+    "currentStreak": 2,
     "longestStreak": 21,
     "bestCount": 607,
     "bestDay": "2026-11-11"
@@ -1432,11 +1432,11 @@
     },
     {
       "date": "2026-12-03",
-      "count": 111
+      "count": 110
     },
     {
       "date": "2026-12-04",
-      "count": 42
+      "count": 41
     },
     {
       "date": "2026-12-05",
@@ -1456,41 +1456,45 @@
     },
     {
       "date": "2026-12-09",
+      "count": 35
+    },
+    {
+      "date": "2026-12-10",
       "count": 0
     }
   ],
   "languages": [
     {
       "name": "Rust",
-      "share": 0.586426482061306
+      "share": 0.5863626894279179
     },
     {
       "name": "PHP",
-      "share": 0.20605323425263103
+      "share": 0.2060308193739835
     },
     {
       "name": "TypeScript",
-      "share": 0.07312406491716841
+      "share": 0.0731161103366578
     },
     {
       "name": "C",
-      "share": 0.034647984392071215
+      "share": 0.034644215315752916
     },
     {
       "name": "JavaScript",
-      "share": 0.02427862838918674
+      "share": 0.024275987311937714
     },
     {
       "name": "Blade",
-      "share": 0.021298829425426057
+      "share": 0.021296512496606003
     },
     {
       "name": "Java",
-      "share": 0.019281343548034745
+      "share": 0.01927924608532149
     },
     {
       "name": "CSS",
-      "share": 0.008260871631936
+      "share": 0.00825997299796976
     }
   ],
   "stars": [
@@ -1499,7 +1503,7 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 166301,
+      "stars": 169264,
       "starredAt": "2026-08-03T10:25:12Z"
     },
     {
@@ -1560,28 +1564,28 @@
       "repo": "oven-sh/bun",
       "url": "https://github.com/oven-sh/bun",
       "avatar": "https://avatars.githubusercontent.com/u/108928776?v=4",
-      "stars": 97384,
+      "stars": 97402,
       "prs": 2
     },
     {
       "repo": "reactive-resume/reactive-resume",
       "url": "https://github.com/reactive-resume/reactive-resume",
       "avatar": "https://avatars.githubusercontent.com/u/245328954?v=4",
-      "stars": 46482,
+      "stars": 46506,
       "prs": 1
     },
     {
       "repo": "symfony/symfony",
       "url": "https://github.com/symfony/symfony",
       "avatar": "https://avatars.githubusercontent.com/u/143937?v=4",
-      "stars": 31539,
+      "stars": 31534,
       "prs": 3
     },
     {
       "repo": "Whisky-App/Whisky",
       "url": "https://github.com/Whisky-App/Whisky",
       "avatar": "https://avatars.githubusercontent.com/u/142730763?v=4",
-      "stars": 15032,
+      "stars": 15031,
       "prs": 1
     }
   ],
@@ -1611,13 +1615,13 @@
     "accessibility": 92,
     "bestPractices": 100,
     "seo": 100,
-    "bytes": 239601
+    "bytes": 239607
   },
   "carbon": {
     "url": "https://clauzier.dev/",
     "rating": "A+",
-    "grams": 0.020390524302,
-    "bytes": 239601,
+    "grams": 0.020391034914,
+    "bytes": 239607,
     "green": true,
     "hostedBy": "OVHcloud"
   }

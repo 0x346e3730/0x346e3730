@@ -7,12 +7,12 @@
   "followers": 23,
   "repos": 29,
   "starsEarned": 12,
-  "updated": "2026-12-10T02:31:16.36602017+04:00",
+  "updated": "2026-12-11T02:31:17.744625014+04:00",
   "totals": {
-    "contributions": 8373,
-    "activeDays": 277,
-    "days": 361,
-    "currentStreak": 2,
+    "contributions": 8395,
+    "activeDays": 278,
+    "days": 362,
+    "currentStreak": 3,
     "longestStreak": 21,
     "bestCount": 607,
     "bestDay": "2026-11-11"
@@ -1460,41 +1460,45 @@
     },
     {
       "date": "2026-12-10",
+      "count": 22
+    },
+    {
+      "date": "2026-12-11",
       "count": 0
     }
   ],
   "languages": [
     {
       "name": "Rust",
-      "share": 0.5863626894279179
+      "share": 0.586224105082141
     },
     {
       "name": "PHP",
-      "share": 0.2060308193739835
+      "share": 0.20598212485977302
     },
     {
       "name": "TypeScript",
-      "share": 0.0731161103366578
+      "share": 0.07309882965270663
     },
     {
       "name": "C",
-      "share": 0.034644215315752916
+      "share": 0.034636027301745455
     },
     {
       "name": "JavaScript",
-      "share": 0.024275987311937714
+      "share": 0.024270249784839944
     },
     {
       "name": "Blade",
-      "share": 0.021296512496606003
+      "share": 0.021291479155800243
     },
     {
       "name": "Java",
-      "share": 0.01927924608532149
+      "share": 0.01927468951691429
     },
     {
       "name": "CSS",
-      "share": 0.00825997299796976
+      "share": 0.008289436291427555
     }
   ],
   "stars": [
@@ -1503,7 +1507,7 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 169264,
+      "stars": 172567,
       "starredAt": "2026-08-03T10:25:12Z"
     },
     {
@@ -1564,14 +1568,14 @@
       "repo": "oven-sh/bun",
       "url": "https://github.com/oven-sh/bun",
       "avatar": "https://avatars.githubusercontent.com/u/108928776?v=4",
-      "stars": 97402,
+      "stars": 97421,
       "prs": 2
     },
     {
       "repo": "reactive-resume/reactive-resume",
       "url": "https://github.com/reactive-resume/reactive-resume",
       "avatar": "https://avatars.githubusercontent.com/u/245328954?v=4",
-      "stars": 46506,
+      "stars": 46540,
       "prs": 1
     },
     {
@@ -1585,7 +1589,7 @@
       "repo": "Whisky-App/Whisky",
       "url": "https://github.com/Whisky-App/Whisky",
       "avatar": "https://avatars.githubusercontent.com/u/142730763?v=4",
-      "stars": 15031,
+      "stars": 15029,
       "prs": 1
     }
   ],
@@ -1597,6 +1601,11 @@
     }
   ],
   "posts": [
+    {
+      "title": "I rewrote my Laravel app in Rust in a week",
+      "url": "https://clauzier.dev/blog/rewriting-laravel-app-in-rust/",
+      "date": "2026-12-10T00:00:00Z"
+    },
     {
       "title": "Keep It Simple, Stupid",
       "url": "https://clauzier.dev/blog/keep-it-simple-stupid/",
@@ -1615,13 +1624,13 @@
     "accessibility": 92,
     "bestPractices": 100,
     "seo": 100,
-    "bytes": 239607
+    "bytes": 240225
   },
   "carbon": {
     "url": "https://clauzier.dev/",
     "rating": "A+",
-    "grams": 0.020391034914,
-    "bytes": 239607,
+    "grams": 0.02044362795,
+    "bytes": 240225,
     "green": true,
     "hostedBy": "OVHcloud"
   }

@@ -7,12 +7,12 @@
   "followers": 23,
   "repos": 30,
   "starsEarned": 12,
-  "updated": "2026-12-12T02:31:19.53502079+04:00",
+  "updated": "2026-12-13T02:31:24.360362976+04:00",
   "totals": {
     "contributions": 9642,
     "activeDays": 279,
-    "days": 363,
-    "currentStreak": 4,
+    "days": 364,
+    "currentStreak": 0,
     "longestStreak": 21,
     "bestCount": 1238,
     "bestDay": "2026-12-11"
@@ -1469,6 +1469,10 @@
     {
       "date": "2026-12-12",
       "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0
     }
   ],
   "languages": [
@@ -1511,7 +1515,7 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 175664,
+      "stars": 177658,
       "starredAt": "2026-08-03T10:25:12Z"
     },
     {
@@ -1519,7 +1523,7 @@
       "url": "https://github.com/dscalzi/HeliosLauncher",
       "description": "☀ Custom launcher for modded minecraft written in Electron and Node.js",
       "language": "JavaScript",
-      "stars": 1026,
+      "stars": 1027,
       "starredAt": "2026-01-19T21:01:07Z"
     },
     {
@@ -1572,21 +1576,21 @@
       "repo": "oven-sh/bun",
       "url": "https://github.com/oven-sh/bun",
       "avatar": "https://avatars.githubusercontent.com/u/108928776?v=4",
-      "stars": 97444,
+      "stars": 97348,
       "prs": 2
     },
     {
       "repo": "reactive-resume/reactive-resume",
       "url": "https://github.com/reactive-resume/reactive-resume",
       "avatar": "https://avatars.githubusercontent.com/u/245328954?v=4",
-      "stars": 46554,
+      "stars": 46578,
       "prs": 1
     },
     {
       "repo": "symfony/symfony",
       "url": "https://github.com/symfony/symfony",
       "avatar": "https://avatars.githubusercontent.com/u/143937?v=4",
-      "stars": 31535,
+      "stars": 31463,
       "prs": 3
     },
     {
@@ -1628,13 +1632,13 @@
     "accessibility": 92,
     "bestPractices": 100,
     "seo": 100,
-    "bytes": 240233
+    "bytes": 240249
   },
   "carbon": {
     "url": "https://clauzier.dev/",
     "rating": "A+",
-    "grams": 0.020444308766,
-    "bytes": 240233,
+    "grams": 0.020445670398,
+    "bytes": 240249,
     "green": true,
     "hostedBy": "OVHcloud"
   }

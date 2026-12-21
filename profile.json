@@ -7,12 +7,12 @@
   "followers": 23,
   "repos": 32,
   "starsEarned": 12,
-  "updated": "2026-12-21T02:39:54.716962093+04:00",
+  "updated": "2026-12-22T02:38:47.804187337+04:00",
   "totals": {
-    "contributions": 9978,
-    "activeDays": 281,
-    "days": 358,
-    "currentStreak": 8,
+    "contributions": 10377,
+    "activeDays": 282,
+    "days": 359,
+    "currentStreak": 9,
     "longestStreak": 21,
     "bestCount": 1239,
     "bestDay": "2026-12-11"
@@ -1448,41 +1448,45 @@
     },
     {
       "date": "2026-12-21",
+      "count": 399
+    },
+    {
+      "date": "2026-12-22",
       "count": 0
     }
   ],
   "languages": [
     {
       "name": "Rust",
-      "share": 0.6426624075096966
+      "share": 0.6285221965578842
     },
     {
       "name": "TypeScript",
-      "share": 0.10285974512079059
+      "share": 0.10034055823826471
     },
     {
       "name": "PHP",
-      "share": 0.101395982892551
-    },
-    {
-      "name": "C",
-      "share": 0.030970324228169314
+      "share": 0.09891264570613499
     },
     {
       "name": "Python",
-      "share": 0.03072254970892069
+      "share": 0.035850943116433324
+    },
+    {
+      "name": "C",
+      "share": 0.030311710898823375
     },
     {
       "name": "JavaScript",
-      "share": 0.02312771272075121
+      "share": 0.029095478840811387
     },
     {
       "name": "Java",
-      "share": 0.019165824751659618
+      "share": 0.01933999410212317
     },
     {
       "name": "Blade",
-      "share": 0.018942950516195524
+      "share": 0.018479009716024408
     }
   ],
   "stars": [
@@ -1491,7 +1495,7 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 198746,
+      "stars": 201898,
       "starredAt": "2026-08-03T10:25:12Z"
     },
     {
@@ -1499,7 +1503,7 @@
       "url": "https://github.com/dscalzi/HeliosLauncher",
       "description": "☀ Custom launcher for modded minecraft written in Electron and Node.js",
       "language": "JavaScript",
-      "stars": 1026,
+      "stars": 1027,
       "starredAt": "2026-01-19T21:01:07Z"
     },
     {
@@ -1552,28 +1556,28 @@
       "repo": "oven-sh/bun",
       "url": "https://github.com/oven-sh/bun",
       "avatar": "https://avatars.githubusercontent.com/u/108928776?v=4",
-      "stars": 97468,
+      "stars": 97519,
       "prs": 2
     },
     {
       "repo": "reactive-resume/reactive-resume",
       "url": "https://github.com/reactive-resume/reactive-resume",
       "avatar": "https://avatars.githubusercontent.com/u/245328954?v=4",
-      "stars": 46742,
+      "stars": 46775,
       "prs": 1
     },
     {
       "repo": "symfony/symfony",
       "url": "https://github.com/symfony/symfony",
       "avatar": "https://avatars.githubusercontent.com/u/143937?v=4",
-      "stars": 31476,
+      "stars": 31477,
       "prs": 3
     },
     {
       "repo": "Whisky-App/Whisky",
       "url": "https://github.com/Whisky-App/Whisky",
       "avatar": "https://avatars.githubusercontent.com/u/142730763?v=4",
-      "stars": 15024,
+      "stars": 15021,
       "prs": 1
     }
   ],
@@ -1608,13 +1612,13 @@
     "accessibility": 92,
     "bestPractices": 100,
     "seo": 100,
-    "bytes": 241296
+    "bytes": 241245
   },
   "carbon": {
     "url": "https://clauzier.dev/",
     "rating": "A+",
-    "grams": 0.020534772192000002,
-    "bytes": 241296,
+    "grams": 0.02053043199,
+    "bytes": 241245,
     "green": true,
     "hostedBy": "OVHcloud"
   }

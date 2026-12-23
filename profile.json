@@ -7,12 +7,12 @@
   "followers": 23,
   "repos": 33,
   "starsEarned": 12,
-  "updated": "2026-12-23T02:37:17.004234645+04:00",
+  "updated": "2026-12-24T02:31:11.953494353+04:00",
   "totals": {
-    "contributions": 10486,
-    "activeDays": 283,
-    "days": 360,
-    "currentStreak": 10,
+    "contributions": 10696,
+    "activeDays": 284,
+    "days": 361,
+    "currentStreak": 11,
     "longestStreak": 21,
     "bestCount": 1239,
     "bestDay": "2026-12-11"
@@ -1456,41 +1456,45 @@
     },
     {
       "date": "2026-12-23",
+      "count": 210
+    },
+    {
+      "date": "2026-12-24",
       "count": 0
     }
   ],
   "languages": [
     {
       "name": "Rust",
-      "share": 0.6250239025754272
+      "share": 0.6207176798430528
     },
     {
       "name": "TypeScript",
-      "share": 0.09975355742142844
+      "share": 0.09896537662149256
     },
     {
       "name": "PHP",
-      "share": 0.0983339982993001
+      "share": 0.0975550658230327
     },
     {
       "name": "Python",
-      "share": 0.03770402136211939
-    },
-    {
-      "name": "C",
-      "share": 0.03013438480686499
+      "share": 0.03819948481782647
     },
     {
       "name": "JavaScript",
-      "share": 0.029794527019758082
+      "share": 0.030135458541071074
+    },
+    {
+      "name": "C",
+      "share": 0.02989568149585996
     },
     {
       "name": "Java",
-      "share": 0.020457389413391765
+      "share": 0.023120608863425367
     },
     {
       "name": "Blade",
-      "share": 0.01837090593438235
+      "share": 0.018225384593867047
     }
   ],
   "stars": [
@@ -1499,7 +1503,7 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 204787,
+      "stars": 207661,
       "starredAt": "2026-08-03T10:25:12Z"
     },
     {
@@ -1507,7 +1511,7 @@
       "url": "https://github.com/dscalzi/HeliosLauncher",
       "description": "☀ Custom launcher for modded minecraft written in Electron and Node.js",
       "language": "JavaScript",
-      "stars": 1027,
+      "stars": 1025,
       "starredAt": "2026-01-19T21:01:07Z"
     },
     {
@@ -1560,21 +1564,21 @@
       "repo": "oven-sh/bun",
       "url": "https://github.com/oven-sh/bun",
       "avatar": "https://avatars.githubusercontent.com/u/108928776?v=4",
-      "stars": 97576,
+      "stars": 97480,
       "prs": 2
     },
     {
       "repo": "reactive-resume/reactive-resume",
       "url": "https://github.com/reactive-resume/reactive-resume",
       "avatar": "https://avatars.githubusercontent.com/u/245328954?v=4",
-      "stars": 46811,
+      "stars": 46842,
       "prs": 1
     },
     {
       "repo": "symfony/symfony",
       "url": "https://github.com/symfony/symfony",
       "avatar": "https://avatars.githubusercontent.com/u/143937?v=4",
-      "stars": 31504,
+      "stars": 31508,
       "prs": 3
     },
     {
@@ -1616,13 +1620,13 @@
     "accessibility": 92,
     "bestPractices": 100,
     "seo": 100,
-    "bytes": 241256
+    "bytes": 242265
   },
   "carbon": {
     "url": "https://clauzier.dev/",
     "rating": "A+",
-    "grams": 0.020531368112,
-    "bytes": 241256,
+    "grams": 0.02061723603,
+    "bytes": 242265,
     "green": true,
     "hostedBy": "OVHcloud"
   }

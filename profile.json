@@ -7,12 +7,12 @@
   "followers": 23,
   "repos": 32,
   "starsEarned": 12,
-  "updated": "2026-12-30T02:31:21.311567657+04:00",
+  "updated": "2026-12-31T02:31:12.068795965+04:00",
   "totals": {
-    "contributions": 11203,
-    "activeDays": 285,
-    "days": 360,
-    "currentStreak": 5,
+    "contributions": 11426,
+    "activeDays": 286,
+    "days": 361,
+    "currentStreak": 6,
     "longestStreak": 21,
     "bestCount": 1239,
     "bestDay": "2026-12-11"
@@ -1428,7 +1428,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 210
+      "count": 213
     },
     {
       "date": "2026-12-24",
@@ -1456,41 +1456,45 @@
     },
     {
       "date": "2026-12-30",
+      "count": 220
+    },
+    {
+      "date": "2026-12-31",
       "count": 0
     }
   ],
   "languages": [
     {
       "name": "Rust",
-      "share": 0.6087171176253383
+      "share": 0.6091911560776883
     },
     {
       "name": "TypeScript",
-      "share": 0.10045553330558402
+      "share": 0.10489533315783085
     },
     {
       "name": "PHP",
-      "share": 0.09419491261981053
+      "share": 0.09213074287344135
     },
     {
       "name": "JavaScript",
-      "share": 0.03703045443177524
+      "share": 0.036729525281340936
     },
     {
       "name": "Java",
-      "share": 0.033235405416821254
+      "share": 0.032507090941424746
     },
     {
       "name": "C",
-      "share": 0.029242703451435148
+      "share": 0.02860188430220858
     },
     {
       "name": "Python",
-      "share": 0.026407018484348857
+      "share": 0.02613236820380948
     },
     {
       "name": "Blade",
-      "share": 0.017036459530682002
+      "share": 0.016663125734085002
     }
   ],
   "stars": [
@@ -1499,7 +1503,7 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 222853,
+      "stars": 225771,
       "starredAt": "2026-08-03T10:25:12Z"
     },
     {
@@ -1507,7 +1511,7 @@
       "url": "https://github.com/dscalzi/HeliosLauncher",
       "description": "☀ Custom launcher for modded minecraft written in Electron and Node.js",
       "language": "JavaScript",
-      "stars": 1026,
+      "stars": 1027,
       "starredAt": "2026-01-19T21:01:07Z"
     },
     {
@@ -1531,7 +1535,7 @@
       "url": "https://github.com/realBritakee/hytale-template-plugin",
       "description": "A template project to create a plugin for Hytale",
       "language": "Kotlin",
-      "stars": 255,
+      "stars": 256,
       "starredAt": "2026-01-13T20:09:09Z"
     }
   ],
@@ -1560,28 +1564,28 @@
       "repo": "oven-sh/bun",
       "url": "https://github.com/oven-sh/bun",
       "avatar": "https://avatars.githubusercontent.com/u/108928776?v=4",
-      "stars": 97651,
+      "stars": 97685,
       "prs": 2
     },
     {
       "repo": "reactive-resume/reactive-resume",
       "url": "https://github.com/reactive-resume/reactive-resume",
       "avatar": "https://avatars.githubusercontent.com/u/245328954?v=4",
-      "stars": 47060,
+      "stars": 47086,
       "prs": 1
     },
     {
       "repo": "symfony/symfony",
       "url": "https://github.com/symfony/symfony",
       "avatar": "https://avatars.githubusercontent.com/u/143937?v=4",
-      "stars": 31515,
+      "stars": 31510,
       "prs": 3
     },
     {
       "repo": "Whisky-App/Whisky",
       "url": "https://github.com/Whisky-App/Whisky",
       "avatar": "https://avatars.githubusercontent.com/u/142730763?v=4",
-      "stars": 15016,
+      "stars": 15015,
       "prs": 1
     }
   ],
@@ -1616,13 +1620,13 @@
     "accessibility": 92,
     "bestPractices": 100,
     "seo": 100,
-    "bytes": 242280
+    "bytes": 242290
   },
   "carbon": {
     "url": "https://clauzier.dev/",
     "rating": "A+",
-    "grams": 0.02061851256,
-    "bytes": 242280,
+    "grams": 0.02061936358,
+    "bytes": 242290,
     "green": true,
     "hostedBy": "OVHcloud"
   }
